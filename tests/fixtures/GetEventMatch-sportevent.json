@@ -1,0 +1,321 @@
+{
+  "error": false,
+  "data": {
+    "ERROBJ": {
+      "ERRORCODE": 0,
+      "ERRORDESC": ""
+    },
+    "sportevent": {
+      "location": "Hinkle Fieldhouse (Indianapolis  IN)",
+      "outcometime": "2026-12-12 01:05:00",
+      "totalover": 211.5,
+      "teama": {
+        "teamcode": "BASK_NBA_SAS",
+        "teamname": "San Antonio Spurs",
+        "line": -2,
+        "linediv": 1.88,
+        "win": 1.73
+      },
+      "margin2value": 11,
+      "teamb": {
+        "teamcode": "BASK_NBA_BOS",
+        "teamname": "Boston Celtics",
+        "line": 2,
+        "linediv": 1.92,
+        "win": 2.1
+      },
+      "totalunder": 211.5,
+      "sportcode": "BASK",
+      "margin1high": 10,
+      "sportscast": {
+        "submarketcount": 848
+      },
+      "suspendtime": "2026-12-12 01:05:00",
+      "comment": "All bets include any overtime.",
+      "submarkets": [
+        {
+          "sgm": false,
+          "eventid": 4332440,
+          "desc": "Player to Make 1+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4332441,
+          "desc": "Player to Make 2+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4332442,
+          "desc": "Player to Make 3+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4332443,
+          "desc": "Player to Make 4+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4332444,
+          "desc": "Player to Make 5+ Threes"
+        }
+      ],
+      "isBetSeekAi": false,
+      "startsin": 78403,
+      "marketmenu": [
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "All"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "Popular"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "Player Markets"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "Margin Markets"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "Double Markets"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "First Quarter Markets"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "First Half Markets"
+        }
+      ],
+      "totaloverdiv": 1.85,
+      "productmenu": {
+        "total": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "mod2": 9999,
+              "price": 1.85,
+              "btype": "TotalOver",
+              "mod1": 211.5
+            },
+            "teamb": {
+              "mod2": 211.5,
+              "price": 1.95,
+              "btype": "TotalUnder",
+              "mod1": -9999
+            }
+          },
+          "label": "Total"
+        },
+        "line": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "mod2": 0,
+              "price": 1.88,
+              "btype": "ALine",
+              "mod1": -2
+            },
+            "teamb": {
+              "mod2": 0,
+              "price": 1.92,
+              "btype": "BLine",
+              "mod1": 2
+            }
+          },
+          "label": "Line"
+        },
+        "margin2": {
+          "status": false,
+          "betproducts": {
+            "teama": {
+              "btype": "AMgn2"
+            },
+            "teamb": {
+              "btype": "BMgn2"
+            }
+          },
+          "label": "Margin 2"
+        },
+        "margin1": {
+          "status": false,
+          "betproducts": {
+            "teama": {
+              "btype": "AMgn1"
+            },
+            "teamb": {
+              "btype": "BMgn1"
+            }
+          },
+          "label": "Margin 1"
+        },
+        "h2h": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "price": 1.73,
+              "btype": "AWin"
+            },
+            "teamb": {
+              "price": 2.1,
+              "btype": "BWin"
+            }
+          },
+          "label": "H2H"
+        }
+      },
+      "benefits": [],
+      "betsuspend": 78403,
+      "sport": "Basketball",
+      "eventstatus": "Open",
+      "sgmmarkets": {
+        "submarkets": [],
+        "grouplabel": "Same Game Multi"
+      },
+      "eventid": 4331972,
+      "isUS": true,
+      "totalunderdiv": 1.95,
+      "eventdesc": "NBA",
+      "margin1low": 1,
+      "sgm": true,
+      "submarketgroup": [
+        {
+          "submarkets": [
+            {
+              "sgm": false,
+              "eventid": 4332435,
+              "desc": "Player to Have 10+ Rebounds"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332454,
+              "desc": "Player to Have 2+ Rebounds"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332455,
+              "desc": "Player to Have 4+ Rebounds"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332433,
+              "desc": "Player to Have 6+ Rebounds"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332434,
+              "desc": "Player to Have 8+ Rebounds"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332436,
+              "desc": "Player to Make 2+ Assists"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332437,
+              "desc": "Player to Make 4+ Assists"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332438,
+              "desc": "Player to Make 6+ Assists"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332439,
+              "desc": "Player to Make 8+ Assists"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332448,
+              "desc": "Player to Score 10+ Points"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332449,
+              "desc": "Player to Score 15+ Points"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332450,
+              "desc": "Player to Score 20+ Points"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332451,
+              "desc": "Player to Score 25+ Points"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332452,
+              "desc": "Player to Score 30+ Points"
+            },
+            {
+              "sgm": false,
+              "eventid": 4332453,
+              "desc": "Player to Score 35+ Points"
+            }
+          ],
+          "sgm": false,
+          "grouplabel": "Player Markets"
+        },
+        {
+          "submarkets": [
+            {
+              "sgm": false,
+              "eventid": 4332432,
+              "desc": "Winning Margin"
+            }
+          ],
+          "sgm": false,
+          "grouplabel": "Margin Markets"
+        },
+        {
+          "submarkets": [
+            {
+              "sgm": false,
+              "eventid": 4332445,
+              "desc": "HT-FT Double"
+            }
+          ],
+          "sgm": false,
+          "grouplabel": "Double Markets"
+        },
+        {
+          "submarkets": [
+            {
+              "sgm": false,
+              "eventid": 4332447,
+              "desc": "First Quarter Winner"
+            }
+          ],
+          "sgm": false,
+          "grouplabel": "First Quarter Markets"
+        },
+        {
+          "submarkets": [
+            {
+              "sgm": false,
+              "eventid": 4332446,
+              "desc": "First Half Winner"
+            }
+          ],
+          "sgm": false,
+          "grouplabel": "First Half Markets"
+        }
+      ]
+    }
+  }
+}

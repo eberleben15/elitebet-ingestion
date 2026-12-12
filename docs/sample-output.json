@@ -1,0 +1,1132 @@
+{
+  "id": "4333005",
+  "home_team": "Memphis Grizzlies",
+  "away_team": "Milwaukee Bucks",
+  "start_time": "2026-12-12T22:05:00",
+  "sport": "Basketball",
+  "league": "NBA",
+  "odds": [
+    {
+      "id": "4333005:total:over-227-5",
+      "market": "total",
+      "bet_name": "Over 227.5",
+      "american_odds": -104
+    },
+    {
+      "id": "4333005:total:under-227-5",
+      "market": "total",
+      "bet_name": "Under 227.5",
+      "american_odds": -118
+    },
+    {
+      "id": "4333005:spread:milwaukee-bucks-8-5",
+      "market": "spread",
+      "bet_name": "Milwaukee Bucks +8.5",
+      "american_odds": -109
+    },
+    {
+      "id": "4333005:spread:memphis-grizzlies-8-5",
+      "market": "spread",
+      "bet_name": "Memphis Grizzlies -8.5",
+      "american_odds": -114
+    },
+    {
+      "id": "4333005:moneyline:milwaukee-bucks",
+      "market": "moneyline",
+      "bet_name": "Milwaukee Bucks",
+      "american_odds": 280
+    },
+    {
+      "id": "4333005:moneyline:memphis-grizzlies",
+      "market": "moneyline",
+      "bet_name": "Memphis Grizzlies",
+      "american_odds": -385
+    },
+    {
+      "id": "4333005:player_to_have_2_rebounds:nate-ament-milwaukee-bucks",
+      "market": "player_to_have_2_rebounds",
+      "bet_name": "Nate Ament (Milwaukee Bucks)",
+      "american_odds": -5000
+    },
+    {
+      "id": "4333005:player_to_have_2_rebounds:pete-nance-milwaukee-bucks",
+      "market": "player_to_have_2_rebounds",
+      "bet_name": "Pete Nance (Milwaukee Bucks)",
+      "american_odds": -2000
+    },
+    {
+      "id": "4333005:player_to_have_2_rebounds:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_have_2_rebounds",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -1250
+    },
+    {
+      "id": "4333005:player_to_have_2_rebounds:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_have_2_rebounds",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": -833
+    },
+    {
+      "id": "4333005:player_to_have_2_rebounds:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_have_2_rebounds",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": -769
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:cedric-coward-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -5000
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:zach-edey-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Zach Edey (Memphis Grizzlies)",
+      "american_odds": -1667
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": -312
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": -286
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:brayden-burries-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": -263
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -238
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:kris-murray-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": -182
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:nate-ament-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Nate Ament (Milwaukee Bucks)",
+      "american_odds": -182
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:tyler-herro-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": -172
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:cam-spencer-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -143
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:pete-nance-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Pete Nance (Milwaukee Bucks)",
+      "american_odds": -133
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -111
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 110
+    },
+    {
+      "id": "4333005:player_to_have_4_rebounds:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_have_4_rebounds",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": 110
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:cedric-coward-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -455
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:zach-edey-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Zach Edey (Memphis Grizzlies)",
+      "american_odds": -333
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": -111
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": -105
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:brayden-burries-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 110
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": 126
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:nate-ament-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Nate Ament (Milwaukee Bucks)",
+      "american_odds": 160
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:kris-murray-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 180
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:tyler-herro-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 190
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:cam-spencer-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": 240
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:pete-nance-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Pete Nance (Milwaukee Bucks)",
+      "american_odds": 240
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": 300
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": 380
+    },
+    {
+      "id": "4333005:player_to_have_6_rebounds:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_have_6_rebounds",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 430
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:kelel-ware-milwaukee-bucks",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": -500
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:cedric-coward-memphis-grizzlies",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -143
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:zach-edey-memphis-grizzlies",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Zach Edey (Memphis Grizzlies)",
+      "american_odds": -125
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": 275
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": 275
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:brayden-burries-milwaukee-bucks",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 330
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": 400
+    },
+    {
+      "id": "4333005:player_to_have_8_rebounds:kris-murray-memphis-grizzlies",
+      "market": "player_to_have_8_rebounds",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 600
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -2000
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -1000
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:brayden-burries-milwaukee-bucks",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": -357
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": -208
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:kris-murray-memphis-grizzlies",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": -200
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": -118
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:kelel-ware-milwaukee-bucks",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": 120
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:zach-edey-memphis-grizzlies",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Zach Edey (Memphis Grizzlies)",
+      "american_odds": 160
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": 170
+    },
+    {
+      "id": "4333005:player_to_make_2_assists:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_make_2_assists",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": 170
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": -400
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -286
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -208
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -161
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:brayden-burries-milwaukee-bucks",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": 210
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:kris-murray-memphis-grizzlies",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 275
+    },
+    {
+      "id": "4333005:player_to_make_4_assists:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_make_4_assists",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 600
+    },
+    {
+      "id": "4333005:player_to_make_6_assists:cam-spencer-memphis-grizzlies",
+      "market": "player_to_make_6_assists",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -667
+    },
+    {
+      "id": "4333005:player_to_make_6_assists:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_6_assists",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 100
+    },
+    {
+      "id": "4333005:player_to_make_6_assists:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_6_assists",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": 120
+    },
+    {
+      "id": "4333005:player_to_make_6_assists:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_6_assists",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": 190
+    },
+    {
+      "id": "4333005:player_to_make_6_assists:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_make_6_assists",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": 240
+    },
+    {
+      "id": "4333005:player_to_make_6_assists:brayden-burries-milwaukee-bucks",
+      "market": "player_to_make_6_assists",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 600
+    },
+    {
+      "id": "4333005:player_to_make_8_assists:cam-spencer-memphis-grizzlies",
+      "market": "player_to_make_8_assists",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -182
+    },
+    {
+      "id": "4333005:player_to_make_8_assists:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_8_assists",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 300
+    },
+    {
+      "id": "4333005:player_to_make_8_assists:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_8_assists",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": 380
+    },
+    {
+      "id": "4333005:player_to_make_8_assists:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_8_assists",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": 650
+    },
+    {
+      "id": "4333005:player_to_score_10_points:cedric-coward-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -5000
+    },
+    {
+      "id": "4333005:player_to_score_10_points:cam-spencer-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -1429
+    },
+    {
+      "id": "4333005:player_to_score_10_points:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_score_10_points",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -400
+    },
+    {
+      "id": "4333005:player_to_score_10_points:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_score_10_points",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -357
+    },
+    {
+      "id": "4333005:player_to_score_10_points:kelel-ware-milwaukee-bucks",
+      "market": "player_to_score_10_points",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": -286
+    },
+    {
+      "id": "4333005:player_to_score_10_points:brayden-burries-milwaukee-bucks",
+      "market": "player_to_score_10_points",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": -182
+    },
+    {
+      "id": "4333005:player_to_score_10_points:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": -182
+    },
+    {
+      "id": "4333005:player_to_score_10_points:zach-edey-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Zach Edey (Memphis Grizzlies)",
+      "american_odds": -154
+    },
+    {
+      "id": "4333005:player_to_score_10_points:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": -147
+    },
+    {
+      "id": "4333005:player_to_score_10_points:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": -118
+    },
+    {
+      "id": "4333005:player_to_score_10_points:kris-murray-memphis-grizzlies",
+      "market": "player_to_score_10_points",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_score_10_points:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_score_10_points",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_score_15_points:tyler-herro-milwaukee-bucks",
+      "market": "player_to_score_15_points",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": -1000
+    },
+    {
+      "id": "4333005:player_to_score_15_points:cedric-coward-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -455
+    },
+    {
+      "id": "4333005:player_to_score_15_points:cam-spencer-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -286
+    },
+    {
+      "id": "4333005:player_to_score_15_points:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_score_15_points",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -125
+    },
+    {
+      "id": "4333005:player_to_score_15_points:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_score_15_points",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -125
+    },
+    {
+      "id": "4333005:player_to_score_15_points:kelel-ware-milwaukee-bucks",
+      "market": "player_to_score_15_points",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": 105
+    },
+    {
+      "id": "4333005:player_to_score_15_points:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 170
+    },
+    {
+      "id": "4333005:player_to_score_15_points:brayden-burries-milwaukee-bucks",
+      "market": "player_to_score_15_points",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 180
+    },
+    {
+      "id": "4333005:player_to_score_15_points:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": 220
+    },
+    {
+      "id": "4333005:player_to_score_15_points:zach-edey-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Zach Edey (Memphis Grizzlies)",
+      "american_odds": 220
+    },
+    {
+      "id": "4333005:player_to_score_15_points:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": 240
+    },
+    {
+      "id": "4333005:player_to_score_15_points:kris-murray-memphis-grizzlies",
+      "market": "player_to_score_15_points",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 600
+    },
+    {
+      "id": "4333005:player_to_score_20_points:tyler-herro-milwaukee-bucks",
+      "market": "player_to_score_20_points",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": -238
+    },
+    {
+      "id": "4333005:player_to_score_20_points:cedric-coward-memphis-grizzlies",
+      "market": "player_to_score_20_points",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -139
+    },
+    {
+      "id": "4333005:player_to_score_20_points:cam-spencer-memphis-grizzlies",
+      "market": "player_to_score_20_points",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": 110
+    },
+    {
+      "id": "4333005:player_to_score_20_points:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_score_20_points",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": 230
+    },
+    {
+      "id": "4333005:player_to_score_20_points:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_score_20_points",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": 260
+    },
+    {
+      "id": "4333005:player_to_score_20_points:kelel-ware-milwaukee-bucks",
+      "market": "player_to_score_20_points",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": 350
+    },
+    {
+      "id": "4333005:player_to_score_20_points:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_score_20_points",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 550
+    },
+    {
+      "id": "4333005:player_to_score_20_points:brayden-burries-milwaukee-bucks",
+      "market": "player_to_score_20_points",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 600
+    },
+    {
+      "id": "4333005:player_to_score_25_points:tyler-herro-milwaukee-bucks",
+      "market": "player_to_score_25_points",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 115
+    },
+    {
+      "id": "4333005:player_to_score_25_points:cedric-coward-memphis-grizzlies",
+      "market": "player_to_score_25_points",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": 210
+    },
+    {
+      "id": "4333005:player_to_score_25_points:cam-spencer-memphis-grizzlies",
+      "market": "player_to_score_25_points",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": 300
+    },
+    {
+      "id": "4333005:player_to_score_30_points:tyler-herro-milwaukee-bucks",
+      "market": "player_to_score_30_points",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 300
+    },
+    {
+      "id": "4333005:player_to_score_30_points:cedric-coward-memphis-grizzlies",
+      "market": "player_to_score_30_points",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": 550
+    },
+    {
+      "id": "4333005:player_to_score_35_points:tyler-herro-milwaukee-bucks",
+      "market": "player_to_score_35_points",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 800
+    },
+    {
+      "id": "4333005:winning_margin:memphis-grizzlies-by-11-points",
+      "market": "winning_margin",
+      "bet_name": "Memphis Grizzlies by 11+ Points",
+      "american_odds": 111
+    },
+    {
+      "id": "4333005:winning_margin:memphis-grizzlies-by-1-10-points",
+      "market": "winning_margin",
+      "bet_name": "Memphis Grizzlies by 1-10 Points",
+      "american_odds": 195
+    },
+    {
+      "id": "4333005:winning_margin:milwaukee-bucks-by-1-10-points",
+      "market": "winning_margin",
+      "bet_name": "Milwaukee Bucks by 1-10 Points",
+      "american_odds": 360
+    },
+    {
+      "id": "4333005:winning_margin:milwaukee-bucks-by-11-points",
+      "market": "winning_margin",
+      "bet_name": "Milwaukee Bucks by 11+ Points",
+      "american_odds": 900
+    },
+    {
+      "id": "4333005:ht_ft_double:memphis-grizzlies-memphis-grizzlies",
+      "market": "ht_ft_double",
+      "bet_name": "Memphis Grizzlies - Memphis Grizzlies",
+      "american_odds": -164
+    },
+    {
+      "id": "4333005:ht_ft_double:milwaukee-bucks-milwaukee-bucks",
+      "market": "ht_ft_double",
+      "bet_name": "Milwaukee Bucks - Milwaukee Bucks",
+      "american_odds": 420
+    },
+    {
+      "id": "4333005:ht_ft_double:milwaukee-bucks-memphis-grizzlies",
+      "market": "ht_ft_double",
+      "bet_name": "Milwaukee Bucks - Memphis Grizzlies",
+      "american_odds": 430
+    },
+    {
+      "id": "4333005:ht_ft_double:memphis-grizzlies-milwaukee-bucks",
+      "market": "ht_ft_double",
+      "bet_name": "Memphis Grizzlies - Milwaukee Bucks",
+      "american_odds": 775
+    },
+    {
+      "id": "4333005:ht_ft_double:tie-memphis-grizzlies",
+      "market": "ht_ft_double",
+      "bet_name": "Tie - Memphis Grizzlies",
+      "american_odds": 2200
+    },
+    {
+      "id": "4333005:ht_ft_double:tie-milwaukee-bucks",
+      "market": "ht_ft_double",
+      "bet_name": "Tie - Milwaukee Bucks",
+      "american_odds": 3000
+    },
+    {
+      "id": "4333005:first_quarter_winner:memphis-grizzlies",
+      "market": "first_quarter_winner",
+      "bet_name": "Memphis Grizzlies",
+      "american_odds": -217
+    },
+    {
+      "id": "4333005:first_quarter_winner:milwaukee-bucks",
+      "market": "first_quarter_winner",
+      "bet_name": "Milwaukee Bucks",
+      "american_odds": 160
+    },
+    {
+      "id": "4333005:first_half_winner:memphis-grizzlies",
+      "market": "first_half_winner",
+      "bet_name": "Memphis Grizzlies",
+      "american_odds": -263
+    },
+    {
+      "id": "4333005:first_half_winner:milwaukee-bucks",
+      "market": "first_half_winner",
+      "bet_name": "Milwaukee Bucks",
+      "american_odds": 195
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": -2000
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -1667
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:a-j-green-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "A.J. Green (Milwaukee Bucks)",
+      "american_odds": -556
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -556
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:kelel-ware-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": -385
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": -357
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:brayden-burries-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": -312
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": -312
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:pete-nance-milwaukee-bucks",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Pete Nance (Milwaukee Bucks)",
+      "american_odds": -312
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:kris-murray-memphis-grizzlies",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": -286
+    },
+    {
+      "id": "4333005:player_to_make_1_threes:isaiah-stewart-memphis-grizzlies",
+      "market": "player_to_make_1_threes",
+      "bet_name": "Isaiah Stewart (Memphis Grizzlies)",
+      "american_odds": -208
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:cam-spencer-memphis-grizzlies",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -500
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -455
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": -400
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": -250
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": -238
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:a-j-green-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "A.J. Green (Milwaukee Bucks)",
+      "american_odds": -139
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": -118
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:kelel-ware-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": 105
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": 115
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:brayden-burries-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:kris-murray-memphis-grizzlies",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_make_2_threes:pete-nance-milwaukee-bucks",
+      "market": "player_to_make_2_threes",
+      "bet_name": "Pete Nance (Milwaukee Bucks)",
+      "american_odds": 150
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:cam-spencer-memphis-grizzlies",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": -161
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": -161
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": -147
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 120
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": 126
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:a-j-green-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "A.J. Green (Milwaukee Bucks)",
+      "american_odds": 200
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:jaime-jaquez-jr-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Jaime Jaquez Jr. (Milwaukee Bucks)",
+      "american_odds": 250
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:kelel-ware-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Kelel Ware (Milwaukee Bucks)",
+      "american_odds": 330
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:taylor-hendricks-memphis-grizzlies",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Taylor Hendricks (Memphis Grizzlies)",
+      "american_odds": 350
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:ousmane-dieng-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Ousmane Dieng (Milwaukee Bucks)",
+      "american_odds": 450
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:brayden-burries-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Brayden Burries (Milwaukee Bucks)",
+      "american_odds": 500
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:kris-murray-memphis-grizzlies",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Kris Murray (Memphis Grizzlies)",
+      "american_odds": 500
+    },
+    {
+      "id": "4333005:player_to_make_3_threes:pete-nance-milwaukee-bucks",
+      "market": "player_to_make_3_threes",
+      "bet_name": "Pete Nance (Milwaukee Bucks)",
+      "american_odds": 500
+    },
+    {
+      "id": "4333005:player_to_make_4_threes:cam-spencer-memphis-grizzlies",
+      "market": "player_to_make_4_threes",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": 160
+    },
+    {
+      "id": "4333005:player_to_make_4_threes:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_4_threes",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": 160
+    },
+    {
+      "id": "4333005:player_to_make_4_threes:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_4_threes",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 160
+    },
+    {
+      "id": "4333005:player_to_make_4_threes:jaylen-wells-memphis-grizzlies",
+      "market": "player_to_make_4_threes",
+      "bet_name": "Jaylen Wells (Memphis Grizzlies)",
+      "american_odds": 300
+    },
+    {
+      "id": "4333005:player_to_make_4_threes:ryan-rollins-milwaukee-bucks",
+      "market": "player_to_make_4_threes",
+      "bet_name": "Ryan Rollins (Milwaukee Bucks)",
+      "american_odds": 300
+    },
+    {
+      "id": "4333005:player_to_make_4_threes:a-j-green-milwaukee-bucks",
+      "market": "player_to_make_4_threes",
+      "bet_name": "A.J. Green (Milwaukee Bucks)",
+      "american_odds": 500
+    },
+    {
+      "id": "4333005:player_to_make_5_threes:cedric-coward-memphis-grizzlies",
+      "market": "player_to_make_5_threes",
+      "bet_name": "Cedric Coward (Memphis Grizzlies)",
+      "american_odds": 350
+    },
+    {
+      "id": "4333005:player_to_make_5_threes:tyler-herro-milwaukee-bucks",
+      "market": "player_to_make_5_threes",
+      "bet_name": "Tyler Herro (Milwaukee Bucks)",
+      "american_odds": 350
+    },
+    {
+      "id": "4333005:player_to_make_5_threes:cam-spencer-memphis-grizzlies",
+      "market": "player_to_make_5_threes",
+      "bet_name": "Cam Spencer (Memphis Grizzlies)",
+      "american_odds": 380
+    }
+  ],
+  "_meta": {
+    "event_id": "4333005",
+    "submarket_fetches": 23,
+    "submarket_errors": [],
+    "market_types": [
+      "first_half_winner",
+      "first_quarter_winner",
+      "ht_ft_double",
+      "moneyline",
+      "player_to_have_2_rebounds",
+      "player_to_have_4_rebounds",
+      "player_to_have_6_rebounds",
+      "player_to_have_8_rebounds",
+      "player_to_make_1_threes",
+      "player_to_make_2_assists",
+      "player_to_make_2_threes",
+      "player_to_make_3_threes",
+      "player_to_make_4_assists",
+      "player_to_make_4_threes",
+      "player_to_make_5_threes",
+      "player_to_make_6_assists",
+      "player_to_make_8_assists",
+      "player_to_score_10_points",
+      "player_to_score_15_points",
+      "player_to_score_20_points",
+      "player_to_score_25_points",
+      "player_to_score_30_points",
+      "player_to_score_35_points",
+      "spread",
+      "total",
+      "winning_margin"
+    ],
+    "submarket_ids": [
+      "4333554",
+      "4333561",
+      "4333562",
+      "4333563",
+      "4333565",
+      "4333566",
+      "4333567",
+      "4333568",
+      "4333555",
+      "4333556",
+      "4333557",
+      "4333558",
+      "4333559",
+      "4333560",
+      "4333550",
+      "4333551",
+      "4333553",
+      "4333552",
+      "4333569",
+      "4333570",
+      "4333571",
+      "4333572",
+      "4333573"
+    ],
+    "submarket_type_labels": [
+      "first_half_winner",
+      "first_quarter_winner",
+      "ht_ft_double",
+      "player_to_have_2_rebounds",
+      "player_to_have_4_rebounds",
+      "player_to_have_6_rebounds",
+      "player_to_have_8_rebounds",
+      "player_to_make_1_threes",
+      "player_to_make_2_assists",
+      "player_to_make_2_threes",
+      "player_to_make_3_threes",
+      "player_to_make_4_assists",
+      "player_to_make_4_threes",
+      "player_to_make_5_threes",
+      "player_to_make_6_assists",
+      "player_to_make_8_assists",
+      "player_to_score_10_points",
+      "player_to_score_15_points",
+      "player_to_score_20_points",
+      "player_to_score_25_points",
+      "player_to_score_30_points",
+      "player_to_score_35_points",
+      "winning_margin"
+    ],
+    "submarket_slot_count": 23
+  }
+}

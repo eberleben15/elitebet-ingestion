@@ -1,0 +1,696 @@
+{
+  "upcoming": [
+    {
+      "location": "Chase Center (San Francisco  CA) | LIVE on ESPN 2 |",
+      "outcometime": "2026-12-11 03:11:00",
+      "totalover": 234.0,
+      "teama": {
+        "teamcode": "BASK_NBA_DEN",
+        "teamname": "Denver Nuggets",
+        "line": -1.5,
+        "linediv": 1.94,
+        "win": 1.81
+      },
+      "margin2value": 11,
+      "teamb": {
+        "teamcode": "BASK_NBA_GSW",
+        "teamname": "Golden State Warriors",
+        "line": 1.5,
+        "linediv": 1.81,
+        "win": 1.95
+      },
+      "totalunder": 234.0,
+      "sportcode": "BASK",
+      "margin1high": 10,
+      "sportscast": {
+        "submarketcount": 1060
+      },
+      "suspendtime": "2026-12-11 03:11:00",
+      "comment": "All bets include any overtime.",
+      "submarkets": [
+        {
+          "sgm": false,
+          "eventid": 4331498,
+          "desc": "First Half Winner"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331499,
+          "desc": "First Quarter Winner"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331497,
+          "desc": "HT-FT Double"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331510,
+          "desc": "Player to Have 10+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331506,
+          "desc": "Player to Have 2+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331507,
+          "desc": "Player to Have 4+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331508,
+          "desc": "Player to Have 6+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331509,
+          "desc": "Player to Have 8+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331515,
+          "desc": "Player to Make 1+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331511,
+          "desc": "Player to Make 2+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331516,
+          "desc": "Player to Make 2+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331517,
+          "desc": "Player to Make 3+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331512,
+          "desc": "Player to Make 4+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331518,
+          "desc": "Player to Make 4+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331519,
+          "desc": "Player to Make 5+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331513,
+          "desc": "Player to Make 6+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331514,
+          "desc": "Player to Make 8+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331500,
+          "desc": "Player to Score 10+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331501,
+          "desc": "Player to Score 15+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331502,
+          "desc": "Player to Score 20+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331503,
+          "desc": "Player to Score 25+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331504,
+          "desc": "Player to Score 30+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331505,
+          "desc": "Player to Score 35+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331496,
+          "desc": "Winning Margin"
+        }
+      ],
+      "isBetSeekAi": true,
+      "startsin": 362,
+      "marketmenu": [
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "All"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "Popular"
+        },
+        {
+          "eventid": 4331498,
+          "marketlabel": "First Half Winner"
+        },
+        {
+          "eventid": 4331499,
+          "marketlabel": "First Quarter Winner"
+        },
+        {
+          "eventid": 4331497,
+          "marketlabel": "HT-FT Double"
+        },
+        {
+          "eventid": 4331510,
+          "marketlabel": "Player to Have 10+ Rebounds"
+        },
+        {
+          "eventid": 4331506,
+          "marketlabel": "Player to Have 2+ Rebounds"
+        },
+        {
+          "eventid": 4331507,
+          "marketlabel": "Player to Have 4+ Rebounds"
+        },
+        {
+          "eventid": 4331508,
+          "marketlabel": "Player to Have 6+ Rebounds"
+        },
+        {
+          "eventid": 4331509,
+          "marketlabel": "Player to Have 8+ Rebounds"
+        },
+        {
+          "eventid": 4331515,
+          "marketlabel": "Player to Make 1+ Threes"
+        },
+        {
+          "eventid": 4331511,
+          "marketlabel": "Player to Make 2+ Assists"
+        },
+        {
+          "eventid": 4331516,
+          "marketlabel": "Player to Make 2+ Threes"
+        },
+        {
+          "eventid": 4331517,
+          "marketlabel": "Player to Make 3+ Threes"
+        },
+        {
+          "eventid": 4331512,
+          "marketlabel": "Player to Make 4+ Assists"
+        },
+        {
+          "eventid": 4331518,
+          "marketlabel": "Player to Make 4+ Threes"
+        },
+        {
+          "eventid": 4331519,
+          "marketlabel": "Player to Make 5+ Threes"
+        },
+        {
+          "eventid": 4331513,
+          "marketlabel": "Player to Make 6+ Assists"
+        },
+        {
+          "eventid": 4331514,
+          "marketlabel": "Player to Make 8+ Assists"
+        },
+        {
+          "eventid": 4331500,
+          "marketlabel": "Player to Score 10+ Points"
+        },
+        {
+          "eventid": 4331501,
+          "marketlabel": "Player to Score 15+ Points"
+        },
+        {
+          "eventid": 4331502,
+          "marketlabel": "Player to Score 20+ Points"
+        },
+        {
+          "eventid": 4331503,
+          "marketlabel": "Player to Score 25+ Points"
+        },
+        {
+          "eventid": 4331504,
+          "marketlabel": "Player to Score 30+ Points"
+        },
+        {
+          "eventid": 4331505,
+          "marketlabel": "Player to Score 35+ Points"
+        },
+        {
+          "eventid": 4331496,
+          "marketlabel": "Winning Margin"
+        }
+      ],
+      "totaloverdiv": 1.88,
+      "productmenu": {
+        "total": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "mod2": 9999,
+              "price": 1.88,
+              "btype": "TotalOver",
+              "mod1": 234.0
+            },
+            "teamb": {
+              "mod2": 234.0,
+              "price": 1.92,
+              "btype": "TotalUnder",
+              "mod1": -9999
+            }
+          },
+          "label": "Total"
+        },
+        "line": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "mod2": 0,
+              "price": 1.94,
+              "btype": "ALine",
+              "mod1": -1.5
+            },
+            "teamb": {
+              "mod2": 0,
+              "price": 1.81,
+              "btype": "BLine",
+              "mod1": 1.5
+            }
+          },
+          "label": "Line"
+        },
+        "margin2": {
+          "status": false,
+          "betproducts": {
+            "teama": {
+              "btype": "AMgn2"
+            },
+            "teamb": {
+              "btype": "BMgn2"
+            }
+          },
+          "label": "Margin 2"
+        },
+        "margin1": {
+          "status": false,
+          "betproducts": {
+            "teama": {
+              "btype": "AMgn1"
+            },
+            "teamb": {
+              "btype": "BMgn1"
+            }
+          },
+          "label": "Margin 1"
+        },
+        "h2h": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "price": 1.81,
+              "btype": "AWin"
+            },
+            "teamb": {
+              "price": 1.95,
+              "btype": "BWin"
+            }
+          },
+          "label": "H2H"
+        }
+      },
+      "betsuspend": 362,
+      "sport": "Basketball",
+      "eventstatus": "Open",
+      "eventid": 4331186,
+      "isUS": true,
+      "totalunderdiv": 1.92,
+      "eventdesc": "NBA",
+      "margin1low": 1,
+      "sgm": true
+    },
+    {
+      "location": "Crypto.com Arena (Los Angeles  CA)",
+      "outcometime": "2026-12-11 03:11:00",
+      "totalover": 225.0,
+      "teama": {
+        "teamcode": "BASK_NBA_UTA",
+        "teamname": "Utah Jazz",
+        "line": 6.0,
+        "linediv": 1.91,
+        "win": 2.9
+      },
+      "margin2value": 11,
+      "teamb": {
+        "teamcode": "BASK_NBA_LAL",
+        "teamname": "Los Angeles Lakers",
+        "line": -6.0,
+        "linediv": 1.89,
+        "win": 1.41
+      },
+      "totalunder": 225.0,
+      "sportcode": "BASK",
+      "margin1high": 10,
+      "sportscast": {
+        "submarketcount": 986
+      },
+      "suspendtime": "2026-12-11 03:11:00",
+      "comment": "All bets include any overtime.",
+      "submarkets": [
+        {
+          "sgm": false,
+          "eventid": 4331522,
+          "desc": "First Half Winner"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331523,
+          "desc": "First Quarter Winner"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331521,
+          "desc": "HT-FT Double"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331537,
+          "desc": "Player to Have 10+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331533,
+          "desc": "Player to Have 2+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331534,
+          "desc": "Player to Have 4+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331535,
+          "desc": "Player to Have 6+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331536,
+          "desc": "Player to Have 8+ Rebounds"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331542,
+          "desc": "Player to Make 1+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331538,
+          "desc": "Player to Make 2+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331543,
+          "desc": "Player to Make 2+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331544,
+          "desc": "Player to Make 3+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331539,
+          "desc": "Player to Make 4+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331545,
+          "desc": "Player to Make 4+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331546,
+          "desc": "Player to Make 5+ Threes"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331540,
+          "desc": "Player to Make 6+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331541,
+          "desc": "Player to Make 8+ Assists"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331524,
+          "desc": "Player to Score 10+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331525,
+          "desc": "Player to Score 15+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331526,
+          "desc": "Player to Score 20+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331527,
+          "desc": "Player to Score 25+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331528,
+          "desc": "Player to Score 30+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331532,
+          "desc": "Player to Score 35+ Points"
+        },
+        {
+          "sgm": false,
+          "eventid": 4331520,
+          "desc": "Winning Margin"
+        }
+      ],
+      "isBetSeekAi": true,
+      "startsin": 362,
+      "marketmenu": [
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "All"
+        },
+        {
+          "sgm": false,
+          "eventid": 0,
+          "marketlabel": "Popular"
+        },
+        {
+          "eventid": 4331522,
+          "marketlabel": "First Half Winner"
+        },
+        {
+          "eventid": 4331523,
+          "marketlabel": "First Quarter Winner"
+        },
+        {
+          "eventid": 4331521,
+          "marketlabel": "HT-FT Double"
+        },
+        {
+          "eventid": 4331537,
+          "marketlabel": "Player to Have 10+ Rebounds"
+        },
+        {
+          "eventid": 4331533,
+          "marketlabel": "Player to Have 2+ Rebounds"
+        },
+        {
+          "eventid": 4331534,
+          "marketlabel": "Player to Have 4+ Rebounds"
+        },
+        {
+          "eventid": 4331535,
+          "marketlabel": "Player to Have 6+ Rebounds"
+        },
+        {
+          "eventid": 4331536,
+          "marketlabel": "Player to Have 8+ Rebounds"
+        },
+        {
+          "eventid": 4331542,
+          "marketlabel": "Player to Make 1+ Threes"
+        },
+        {
+          "eventid": 4331538,
+          "marketlabel": "Player to Make 2+ Assists"
+        },
+        {
+          "eventid": 4331543,
+          "marketlabel": "Player to Make 2+ Threes"
+        },
+        {
+          "eventid": 4331544,
+          "marketlabel": "Player to Make 3+ Threes"
+        },
+        {
+          "eventid": 4331539,
+          "marketlabel": "Player to Make 4+ Assists"
+        },
+        {
+          "eventid": 4331545,
+          "marketlabel": "Player to Make 4+ Threes"
+        },
+        {
+          "eventid": 4331546,
+          "marketlabel": "Player to Make 5+ Threes"
+        },
+        {
+          "eventid": 4331540,
+          "marketlabel": "Player to Make 6+ Assists"
+        },
+        {
+          "eventid": 4331541,
+          "marketlabel": "Player to Make 8+ Assists"
+        },
+        {
+          "eventid": 4331524,
+          "marketlabel": "Player to Score 10+ Points"
+        },
+        {
+          "eventid": 4331525,
+          "marketlabel": "Player to Score 15+ Points"
+        },
+        {
+          "eventid": 4331526,
+          "marketlabel": "Player to Score 20+ Points"
+        },
+        {
+          "eventid": 4331527,
+          "marketlabel": "Player to Score 25+ Points"
+        },
+        {
+          "eventid": 4331528,
+          "marketlabel": "Player to Score 30+ Points"
+        },
+        {
+          "eventid": 4331532,
+          "marketlabel": "Player to Score 35+ Points"
+        },
+        {
+          "eventid": 4331520,
+          "marketlabel": "Winning Margin"
+        }
+      ],
+      "totaloverdiv": 1.96,
+      "productmenu": {
+        "total": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "mod2": 9999,
+              "price": 1.96,
+              "btype": "TotalOver",
+              "mod1": 225.0
+            },
+            "teamb": {
+              "mod2": 225.0,
+              "price": 1.84,
+              "btype": "TotalUnder",
+              "mod1": -9999
+            }
+          },
+          "label": "Total"
+        },
+        "line": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "mod2": 0,
+              "price": 1.91,
+              "btype": "ALine",
+              "mod1": 6.0
+            },
+            "teamb": {
+              "mod2": 0,
+              "price": 1.89,
+              "btype": "BLine",
+              "mod1": -6.0
+            }
+          },
+          "label": "Line"
+        },
+        "margin2": {
+          "status": false,
+          "betproducts": {
+            "teama": {
+              "btype": "AMgn2"
+            },
+            "teamb": {
+              "btype": "BMgn2"
+            }
+          },
+          "label": "Margin 2"
+        },
+        "margin1": {
+          "status": false,
+          "betproducts": {
+            "teama": {
+              "btype": "AMgn1"
+            },
+            "teamb": {
+              "btype": "BMgn1"
+            }
+          },
+          "label": "Margin 1"
+        },
+        "h2h": {
+          "status": true,
+          "betproducts": {
+            "teama": {
+              "price": 2.9,
+              "btype": "AWin"
+            },
+            "teamb": {
+              "price": 1.41,
+              "btype": "BWin"
+            }
+          },
+          "label": "H2H"
+        }
+      },
+      "betsuspend": 362,
+      "sport": "Basketball",
+      "eventstatus": "Open",
+      "eventid": 4331187,
+      "isUS": true,
+      "totalunderdiv": 1.84,
+      "eventdesc": "NBA",
+      "margin1low": 1,
+      "sgm": true
+    }
+  ]
+}

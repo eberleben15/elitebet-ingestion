@@ -1,0 +1,9 @@
+# FAKE placeholder — NOT a real Elitebet session. Safe to commit.
+#
+# After AU VPN + Chrome DevTools (Application → Cookies), copy the real Cookie
+# header value into ONE of:
+#   cp cookie.example .cookie    # repo root, gitignored
+#   cp cookie.example ~/.elitebet-cookie
+# Then replace the line below with the real value (single line, no "Cookie:" prefix).
+
+__cf_bm=EXAMPLE_FAKE_NOT_REAL; session_id=placeholder00000000; path=/; Secure; HttpOnly

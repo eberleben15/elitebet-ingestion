@@ -1,0 +1,16 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.DS_Store
+.cookie
+.elitebet-cookie
+*.cookie
+!cookie.example
+*.conflict.json
+captures/
+samples/

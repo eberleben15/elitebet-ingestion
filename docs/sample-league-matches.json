@@ -1,0 +1,376 @@
+{
+  "league": "NBA",
+  "sport": "Basketball",
+  "match_count": 8,
+  "extracted_at": "2026-12-12",
+  "matches": [
+    {
+      "id": "4333005",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Milwaukee Bucks",
+      "start_time": "2026-12-12T22:05:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333005:total:over-227-5",
+          "market": "total",
+          "bet_name": "Over 227.5",
+          "american_odds": -104
+        },
+        {
+          "id": "4333005:total:under-227-5",
+          "market": "total",
+          "bet_name": "Under 227.5",
+          "american_odds": -118
+        },
+        {
+          "id": "4333005:spread:milwaukee-bucks-8-5",
+          "market": "spread",
+          "bet_name": "Milwaukee Bucks +8.5",
+          "american_odds": -109
+        },
+        {
+          "id": "4333005:spread:memphis-grizzlies-8-5",
+          "market": "spread",
+          "bet_name": "Memphis Grizzlies -8.5",
+          "american_odds": -114
+        },
+        {
+          "id": "4333005:moneyline:milwaukee-bucks",
+          "market": "moneyline",
+          "bet_name": "Milwaukee Bucks",
+          "american_odds": 280
+        },
+        {
+          "id": "4333005:moneyline:memphis-grizzlies",
+          "market": "moneyline",
+          "bet_name": "Memphis Grizzlies",
+          "american_odds": -385
+        }
+      ]
+    },
+    {
+      "id": "4333006",
+      "home_team": "Washington Wizards",
+      "away_team": "Charlotte Hornets",
+      "start_time": "2026-12-13T00:05:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333006:total:over-217-0",
+          "market": "total",
+          "bet_name": "Over 217.0",
+          "american_odds": -108
+        },
+        {
+          "id": "4333006:total:under-217-0",
+          "market": "total",
+          "bet_name": "Under 217.0",
+          "american_odds": -115
+        },
+        {
+          "id": "4333006:spread:charlotte-hornets-1",
+          "market": "spread",
+          "bet_name": "Charlotte Hornets +1",
+          "american_odds": -115
+        },
+        {
+          "id": "4333006:spread:washington-wizards-1",
+          "market": "spread",
+          "bet_name": "Washington Wizards -1",
+          "american_odds": -108
+        },
+        {
+          "id": "4333006:moneyline:charlotte-hornets",
+          "market": "moneyline",
+          "bet_name": "Charlotte Hornets",
+          "american_odds": -110
+        },
+        {
+          "id": "4333006:moneyline:washington-wizards",
+          "market": "moneyline",
+          "bet_name": "Washington Wizards",
+          "american_odds": -112
+        }
+      ]
+    },
+    {
+      "id": "4333007",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Orlando Magic",
+      "start_time": "2026-12-13T00:35:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333007:total:over-215-0",
+          "market": "total",
+          "bet_name": "Over 215.0",
+          "american_odds": -114
+        },
+        {
+          "id": "4333007:total:under-215-0",
+          "market": "total",
+          "bet_name": "Under 215.0",
+          "american_odds": -109
+        },
+        {
+          "id": "4333007:spread:orlando-magic-3-5",
+          "market": "spread",
+          "bet_name": "Orlando Magic +3.5",
+          "american_odds": -119
+        },
+        {
+          "id": "4333007:spread:philadelphia-76ers-3-5",
+          "market": "spread",
+          "bet_name": "Philadelphia 76ers -3.5",
+          "american_odds": -103
+        },
+        {
+          "id": "4333007:moneyline:orlando-magic",
+          "market": "moneyline",
+          "bet_name": "Orlando Magic",
+          "american_odds": 128
+        },
+        {
+          "id": "4333007:moneyline:philadelphia-76ers",
+          "market": "moneyline",
+          "bet_name": "Philadelphia 76ers",
+          "american_odds": -161
+        }
+      ]
+    },
+    {
+      "id": "4333008",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Golden State Warriors",
+      "start_time": "2026-12-13T01:05:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333008:total:over-234-0",
+          "market": "total",
+          "bet_name": "Over 234.0",
+          "american_odds": -108
+        },
+        {
+          "id": "4333008:total:under-234-0",
+          "market": "total",
+          "bet_name": "Under 234.0",
+          "american_odds": -115
+        },
+        {
+          "id": "4333008:spread:golden-state-warriors-3",
+          "market": "spread",
+          "bet_name": "Golden State Warriors +3",
+          "american_odds": -114
+        },
+        {
+          "id": "4333008:spread:cleveland-cavaliers-3",
+          "market": "spread",
+          "bet_name": "Cleveland Cavaliers -3",
+          "american_odds": -109
+        },
+        {
+          "id": "4333008:moneyline:golden-state-warriors",
+          "market": "moneyline",
+          "bet_name": "Golden State Warriors",
+          "american_odds": 118
+        },
+        {
+          "id": "4333008:moneyline:cleveland-cavaliers",
+          "market": "moneyline",
+          "bet_name": "Cleveland Cavaliers",
+          "american_odds": -147
+        }
+      ]
+    },
+    {
+      "id": "4333009",
+      "home_team": "Miami Heat",
+      "away_team": "New York Knicks",
+      "start_time": "2026-12-13T01:41:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333009:total:over-224-0",
+          "market": "total",
+          "bet_name": "Over 224.0",
+          "american_odds": -103
+        },
+        {
+          "id": "4333009:total:under-224-0",
+          "market": "total",
+          "bet_name": "Under 224.0",
+          "american_odds": -120
+        },
+        {
+          "id": "4333009:spread:new-york-knicks-2-5",
+          "market": "spread",
+          "bet_name": "New York Knicks +2.5",
+          "american_odds": -111
+        },
+        {
+          "id": "4333009:spread:miami-heat-2-5",
+          "market": "spread",
+          "bet_name": "Miami Heat -2.5",
+          "american_odds": -111
+        },
+        {
+          "id": "4333009:moneyline:new-york-knicks",
+          "market": "moneyline",
+          "bet_name": "New York Knicks",
+          "american_odds": 116
+        },
+        {
+          "id": "4333009:moneyline:miami-heat",
+          "market": "moneyline",
+          "bet_name": "Miami Heat",
+          "american_odds": -145
+        }
+      ]
+    },
+    {
+      "id": "4333010",
+      "home_team": "Phoenix Suns",
+      "away_team": "Minnesota Timberwolves",
+      "start_time": "2026-12-13T02:05:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333010:total:over-219-0",
+          "market": "total",
+          "bet_name": "Over 219.0",
+          "american_odds": -102
+        },
+        {
+          "id": "4333010:total:under-219-0",
+          "market": "total",
+          "bet_name": "Under 219.0",
+          "american_odds": -122
+        },
+        {
+          "id": "4333010:spread:minnesota-timberwolves-2-5",
+          "market": "spread",
+          "bet_name": "Minnesota Timberwolves -2.5",
+          "american_odds": -110
+        },
+        {
+          "id": "4333010:spread:phoenix-suns-2-5",
+          "market": "spread",
+          "bet_name": "Phoenix Suns +2.5",
+          "american_odds": -112
+        },
+        {
+          "id": "4333010:moneyline:minnesota-timberwolves",
+          "market": "moneyline",
+          "bet_name": "Minnesota Timberwolves",
+          "american_odds": -141
+        },
+        {
+          "id": "4333010:moneyline:phoenix-suns",
+          "market": "moneyline",
+          "bet_name": "Phoenix Suns",
+          "american_odds": 112
+        }
+      ]
+    },
+    {
+      "id": "4333011",
+      "home_team": "Utah Jazz",
+      "away_team": "Denver Nuggets",
+      "start_time": "2026-12-13T02:35:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333011:total:over-233-5",
+          "market": "total",
+          "bet_name": "Over 233.5",
+          "american_odds": -111
+        },
+        {
+          "id": "4333011:total:under-233-5",
+          "market": "total",
+          "bet_name": "Under 233.5",
+          "american_odds": -111
+        },
+        {
+          "id": "4333011:spread:denver-nuggets-6",
+          "market": "spread",
+          "bet_name": "Denver Nuggets -6",
+          "american_odds": -106
+        },
+        {
+          "id": "4333011:spread:utah-jazz-6",
+          "market": "spread",
+          "bet_name": "Utah Jazz +6",
+          "american_odds": -116
+        },
+        {
+          "id": "4333011:moneyline:denver-nuggets",
+          "market": "moneyline",
+          "bet_name": "Denver Nuggets",
+          "american_odds": -233
+        },
+        {
+          "id": "4333011:moneyline:utah-jazz",
+          "market": "moneyline",
+          "bet_name": "Utah Jazz",
+          "american_odds": 180
+        }
+      ]
+    },
+    {
+      "id": "4333012",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Atlanta Hawks",
+      "start_time": "2026-12-13T03:05:00",
+      "sport": "Basketball",
+      "league": "NBA",
+      "odds": [
+        {
+          "id": "4333012:total:over-225-0",
+          "market": "total",
+          "bet_name": "Over 225.0",
+          "american_odds": -110
+        },
+        {
+          "id": "4333012:total:under-225-0",
+          "market": "total",
+          "bet_name": "Under 225.0",
+          "american_odds": -112
+        },
+        {
+          "id": "4333012:spread:atlanta-hawks-1-5",
+          "market": "spread",
+          "bet_name": "Atlanta Hawks +1.5",
+          "american_odds": -106
+        },
+        {
+          "id": "4333012:spread:portland-trail-blazers-1-5",
+          "market": "spread",
+          "bet_name": "Portland Trail Blazers -1.5",
+          "american_odds": -115
+        },
+        {
+          "id": "4333012:moneyline:atlanta-hawks",
+          "market": "moneyline",
+          "bet_name": "Atlanta Hawks",
+          "american_odds": 102
+        },
+        {
+          "id": "4333012:moneyline:portland-trail-blazers",
+          "market": "moneyline",
+          "bet_name": "Portland Trail Blazers",
+          "american_odds": -127
+        }
+      ]
+    }
+  ]
+}

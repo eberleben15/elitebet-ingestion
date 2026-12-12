@@ -1,0 +1,32 @@
+{
+  "error": false,
+  "data": {
+    "sportmarket": {
+      "outcometime": "2026-12-12 22:05:00",
+      "sport": "Basketball",
+      "eventstatus": "Open",
+      "sportcode": "BASK",
+      "eventid": 4333557,
+      "eventdesc": "Player to Score 20+ Points - Milwaukee Bucks vs Memphis Grizzlies",
+      "parenteventid": 4333005,
+      "competitors": [
+        {
+          "compname": "Tyler Herro (Milwaukee Bucks)",
+          "teamcode": "BASK_NBA_MIL",
+          "compid": 35451303,
+          "fixedwin": 1.42
+        },
+        {
+          "compname": "Cedric Coward (Memphis Grizzlies)",
+          "teamcode": "BASK_NBA_MEM",
+          "compid": 35451283,
+          "fixedwin": 1.72
+        }
+      ]
+    },
+    "ERROBJ": {
+      "ERRORCODE": 0,
+      "ERRORDESC": ""
+    }
+  }
+}
